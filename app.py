@@ -33,7 +33,6 @@ TRANSLATIONS = {
         "indexing_spinner": "Rapor okunuyor, parçalanıyor ve FAISS'e kaydediliyor...",
         "index_success": "✅ Başarılı! {count} metin parçası indekslendi.",
         "reset_chat": "🗑️ Sohbeti Sıfırla",
-        "sys_status": "Sistem Durumu: Çevrimiçi (Bulut)",
         "pred_header": "🎯 Derin Öğrenme (GRU) Fiyat Tahmini",
         "ticker_label": "Hisse Kodu (Örn: AAPL, THYAO.IS, ASELS.IS):",
         "predict_btn": "Tahmin Et",
@@ -60,7 +59,6 @@ TRANSLATIONS = {
         "indexing_spinner": "Reading report, chunking, and embedding into FAISS...",
         "index_success": "✅ Success! {count} text chunks indexed.",
         "reset_chat": "🗑️ Reset Chat",
-        "sys_status": "System Status: Online (Cloud)",
         "pred_header": "🎯 Deep Learning (GRU) Price Forecaster",
         "ticker_label": "Stock Symbol (e.g. AAPL, MSFT, THYAO.IS):",
         "predict_btn": "Forecast",
@@ -115,7 +113,6 @@ with st.sidebar:
         st.rerun()
 
     st.markdown("---")
-    st.success(f"🟢 {t['sys_status']}")
 
 # Oturum ve hafıza kontrolü
 if "session_id" not in st.session_state:
